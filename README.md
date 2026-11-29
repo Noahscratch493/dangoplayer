@@ -3,6 +3,8 @@
 **An Open Source Video Player created in [CattyMod](https://cattymod.app).**
 
 <img src="screenshot.png" alt="DangoPLAYER Screenshot" width="500">
+
+
 DangoPLAYER is a video player project made in CattyMod, designed to make watching videos simple and convenient. It supports local video files, video links, playback controls, and more!
 
 ## 🚀 Try DangoPLAYER
